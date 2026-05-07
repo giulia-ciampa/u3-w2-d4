@@ -6,6 +6,7 @@ const SingleBook = function ({ libro, selectedAsin, changeSelectedAsin }) {
       {" "}
       {/*this.props.libro viene passato dal padre BookList */}
       <Card
+        data-testid="card"
         style={{
           border:
             selectedAsin === libro.asin //primo prop è lo state di BookList(padre) che viene passato come prop al figlio, secondo prop libro mostrato ora

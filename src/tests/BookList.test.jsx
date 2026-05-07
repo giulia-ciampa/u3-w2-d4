@@ -60,13 +60,13 @@ describe("montaggio cards", () => {
 
   it("checks if by clicking the card becomes red", () => {
     render(<BookList libri={historyBooks} />)
-    const cards = screen.getAllByTestId("cards")
+    const cards = screen.getAllByTestId("card")
     const primaCard = cards[0]
 
     //simulo il click sulla prima card
 
-    expect(primaCard).not.toHaveStyle({ border: "3px solid red" })
+    expect(primaCard).not.toHaveStyle("border: 3px solid rgb(255, 0, 0)")
     fireEvent.click(primaCard)
-    expect(primaCard).toHaveStyle({ border: "3px solid red" })
+    expect(primaCard).toHaveStyle("border: 3px solid rgb(255, 0, 0)")
   })
 })

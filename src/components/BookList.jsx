@@ -62,7 +62,6 @@ const BookList = function ({ libri }) {
                         //libro a sinistra è la props che viene passata al figlio SingleBook.
                         selectedAsin={selectedAsin} // nome della prop che il figlio riceve = {state del padre}
                         changeSelectedAsin={setSelectedAsin} //nome della prop funzione che il figlio riceve = {stato del padre}
-                        data-testid="card"
                       />
                     </Col>
                   )
